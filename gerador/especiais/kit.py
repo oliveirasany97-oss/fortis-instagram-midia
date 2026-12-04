@@ -131,6 +131,34 @@ CHECA_JS = """
 """
 
 
+RECTS_JS = """
+() => {
+  const ar = document.querySelector('.arte').getBoundingClientRect(); const out = [];
+  for (const e of document.querySelectorAll('.k')) {
+    if (e.tagName === 'IMG') continue;
+    const tw = document.createTreeWalker(e, NodeFilter.SHOW_TEXT); let nd;
+    while ((nd = tw.nextNode())) { if (!nd.textContent.trim()) continue; const g = document.createRange(); g.selectNodeContents(nd);
+      for (const q of g.getClientRects()) { if (q.width < 2) continue; const hh = q.bottom - q.top;
+        out.push([q.left - ar.left, q.top - ar.top + hh * .12, q.right - ar.left, q.bottom - ar.top - hh * .08, (e.className + ' ' + e.innerText).slice(0, 40).replace(/\\n/g, ' / ')]); } }
+  }
+  return out;
+}
+"""
+
+
+def linha_cortando(normal, sem_linha, rects):
+    """Compara a arte com e sem as linhas douradas do fundo: se a linha aparece dentro da caixa de um texto, avisa."""
+    import numpy as np
+    a = np.asarray(Image.open(normal).convert('RGB'), dtype=np.int16); b = np.asarray(Image.open(sem_linha).convert('RGB'), dtype=np.int16)
+    m = (np.abs(a - b).sum(axis=2) > 150)  # só o trecho forte da linha (o brilho fraco de fundo não conta)
+    avisos = []
+    for x0, y0, x1, y1, n in rects:
+        x0, y0, x1, y1 = max(0, int(x0)), max(0, int(y0)), int(x1), int(y1)
+        q = int(m[y0:y1, x0:x1].sum())
+        if q > 40: avisos.append(f'LINHA DOURADA CORTA TEXTO ({q} px): ' + n)
+    return sorted(set(avisos))
+
+
 async def renderizar(itens, saida):
     os.makedirs(saida, exist_ok=True)
     tmp = os.path.join(G.AQUI, ".tmp"); os.makedirs(tmp, exist_ok=True)
@@ -146,7 +174,11 @@ async def renderizar(itens, saida):
             await pg.evaluate(G.AJUSTE_JS)
             res = await pg.evaluate(CHECA_JS)
             png = os.path.join(tmp, nome + ".png")
-            await pg.screenshot(path=png); await pg.close()
+            await pg.screenshot(path=png)
+            rects = await pg.evaluate(RECTS_JS)
+            await pg.add_style_tag(content='.beam{display:none!important}')
+            png2 = os.path.join(tmp, nome + "-semlinha.png"); await pg.screenshot(path=png2); await pg.close()
+            res["r"] += linha_cortando(png, png2, rects)
             Image.open(png).convert("RGB").save(os.path.join(saida, nome + ".jpg"), quality=92)
             falhas += len(res["r"])
             print("ok" if not res["r"] else "ATENÇÃO", nome, "títulos(px):", res["t"])
