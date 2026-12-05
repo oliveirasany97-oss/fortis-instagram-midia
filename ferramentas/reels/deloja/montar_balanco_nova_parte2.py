@@ -8,7 +8,7 @@ W, H = 1080, 1920
 B = '/mnt/user-data/uploads/439166.mp4'
 T = os.path.abspath('tmp'); os.makedirs(T, exist_ok=True)
 VOZ = os.path.abspath('voz.mp3'); MUS = sys.argv[1] if len(sys.argv) > 1 else None
-FIM = 37.5; CARD = 3.6
+FIM = 38.1; CARD = 3.6
 
 def sh(c):
     r = subprocess.run(c, shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
@@ -17,7 +17,7 @@ def sh(c):
 # (início no reel, fonte, início na fonte)
 CORTES = [(0.00, B, 0.0), (2.0, B, 3.0), (3.85, B, 12.6), (8.6, B, 18.0), (10.9, B, 20.3),
           (12.9, B, 33.0), (15.9, B, 22.5), (18.0, B, 45.2), (21.55, B, 5.0), (24.1, B, 24.5),
-          (27.9, B, 48.8), (31.9, B, 6.0), (33.8, B, 40.3)]
+          (27.9, B, 48.8), (31.9, B, 6.0), (33.8, B, 39.9)]
 
 LEG = [(3.85, 6.4, 'CADA PALETE CONTADO<br>GANHA A ETIQUETA:'),
        (6.4, 8.6, '<b>CONTADO.<br>COLETADO.</b>'),
@@ -30,8 +30,8 @@ LEG = [(3.85, 6.4, 'CADA PALETE CONTADO<br>GANHA A ETIQUETA:'),
        (23.95, 27.85, 'NÚMERO DO SISTEMA =<br><b>NÚMERO DA PRATELEIRA.</b>'),
        (27.85, 32.0, 'EM <b>2027</b>, ESTOQUE ERRADO<br>VIRA <b>PREÇO ERRADO.</b>'),
        (32.0, 33.6, 'E <b>IMPOSTO ERRADO.</b>'),
-       (33.6, 35.75, 'FORTÍS SOLUÇÕES MATCON'),
-       (35.75, FIM, 'DE LOJA EM LOJA.')]
+       (33.6, 36.75, 'FORTÍS SOLUÇÕES MATCON'),
+       (36.75, FIM, 'DE LOJA EM LOJA.')]
 
 CSS = """body{margin:0;background:transparent!important}
 .ov{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Mont,sans-serif;color:#fff}
