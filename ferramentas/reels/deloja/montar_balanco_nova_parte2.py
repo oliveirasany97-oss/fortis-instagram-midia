@@ -8,7 +8,7 @@ W, H = 1080, 1920
 B = '/mnt/user-data/uploads/439166.mp4'
 T = os.path.abspath('tmp'); os.makedirs(T, exist_ok=True)
 VOZ = os.path.abspath('voz.mp3'); MUS = sys.argv[1] if len(sys.argv) > 1 else None
-FIM = 38.1; CARD = 3.6
+FIM = 37.6; CARD = 3.6
 
 def sh(c):
     r = subprocess.run(c, shell=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, text=True)
@@ -30,8 +30,8 @@ LEG = [(3.85, 6.4, 'CADA PALETE CONTADO<br>GANHA A ETIQUETA:'),
        (23.95, 27.85, 'NÚMERO DO SISTEMA =<br><b>NÚMERO DA PRATELEIRA.</b>'),
        (27.85, 32.0, 'EM <b>2027</b>, ESTOQUE ERRADO<br>VIRA <b>PREÇO ERRADO.</b>'),
        (32.0, 33.6, 'E <b>IMPOSTO ERRADO.</b>'),
-       (33.6, 36.75, 'FORTÍS SOLUÇÕES MATCON'),
-       (36.75, FIM, 'DE LOJA EM LOJA.')]
+       (33.6, 35.95, 'FORTÍS SOLUÇÕES MATCON'),
+       (35.95, FIM, 'DE LOJA EM LOJA.')]
 
 CSS = """body{margin:0;background:transparent!important}
 .ov{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:Mont,sans-serif;color:#fff}
