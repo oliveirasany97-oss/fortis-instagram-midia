@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-13",
+ "rede": "threads",
+ "posts": [
+  {
+   "hora": "07:00",
+   "tipo": "Bilhete que Fica",
+   "texto": "Bilhete que fica:\n\n\"Ninguém entra duas vezes no mesmo rio.\"\n— Heráclito, filósofo grego\n\nBom dia.",
+   "arte": "https://raw.githubusercontent.com/oliveirasany97-oss/fortis-instagram-midia/main/posts/2026-12/bilhete/bilhete-2026-12-13.png"
+  },
+  {
+   "hora": "18:00",
+   "tipo": "A conta da loja",
+   "texto": "A conta da loja: duas viagens extras por semana por entrega errada custam R$ 7.680 no ano.\n\nExemplo ilustrativo.",
+   "arte": "https://static.metricool.com/planner/202611/7231932-file-367736627864942927.jpeg"
+  }
+ ]
+}

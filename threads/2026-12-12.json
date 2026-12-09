@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-12",
+ "rede": "threads",
+ "posts": [
+  {
+   "hora": "07:00",
+   "tipo": "Bilhete que Fica",
+   "texto": "Bilhete que fica:\n\n\"O começo é a parte mais importante do trabalho.\"\n— Platão, A República\n\nBom dia.",
+   "arte": "https://raw.githubusercontent.com/oliveirasany97-oss/fortis-instagram-midia/main/posts/2026-12/bilhete/bilhete-2026-12-12.png"
+  },
+  {
+   "hora": "18:00",
+   "tipo": "A conta da loja",
+   "texto": "Escala 5x2 começa em 16/12: confira documentos, operação e regras de transição.\n\nValide a escala da sua loja com o seu contador.",
+   "arte": "https://static.metricool.com/planner/202611/7231932-file-9864312418399205866.jpeg"
+  }
+ ]
+}

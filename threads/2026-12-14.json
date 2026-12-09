@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-14",
+ "rede": "threads",
+ "posts": [
+  {
+   "hora": "07:00",
+   "tipo": "Bilhete que Fica",
+   "texto": "Bilhete que fica:\n\n\"Mudam-se os tempos, mudam-se as vontades.\"\n— Luís de Camões, Sonetos\n\nBom dia.",
+   "arte": "https://raw.githubusercontent.com/oliveirasany97-oss/fortis-instagram-midia/main/posts/2026-12/bilhete/bilhete-2026-12-14.png"
+  },
+  {
+   "hora": "18:00",
+   "tipo": "A conta da loja",
+   "texto": "Faltam 2 dias para a escala 5x2: a partir de 16/12, jornada máxima de 42 horas e duas folgas remuneradas por semana.",
+   "arte": "https://static.metricool.com/planner/202611/7231932-file-16078609440211804464.jpeg"
+  }
+ ]
+}

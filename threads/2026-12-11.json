@@ -1,0 +1,18 @@
+{
+ "data": "2026-12-11",
+ "rede": "threads",
+ "posts": [
+  {
+   "hora": "07:00",
+   "tipo": "Bilhete que Fica",
+   "texto": "Bilhete que fica:\n\n\"Não são as coisas que nos perturbam, mas a opinião que temos delas.\"\n— Epicteto, Manual\n\nBom dia.",
+   "arte": "https://raw.githubusercontent.com/oliveirasany97-oss/fortis-instagram-midia/main/posts/2026-12/bilhete/bilhete-2026-12-11.png"
+  },
+  {
+   "hora": "18:00",
+   "tipo": "A conta da loja",
+   "texto": "O cliente pediu desconto?\n\nMostre valor, troque desconto por quantidade ou forma de pagamento e combine o limite com a equipe.",
+   "arte": "https://static.metricool.com/planner/202611/7231932-file-17304784623131412204.jpeg"
+  }
+ ]
+}
